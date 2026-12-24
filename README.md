@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Amna Zafar
+#  Hi, I'm Amna Zafar
 **A passionate AI Engineer || Automation Specialist || AI Strategy Consultant**
 
 Email Me 👉 ✉️ **amnaatvc@gmail.com** For Collaboration or Project 😊

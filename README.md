@@ -1,7 +1,7 @@
 #  Hi, I'm Amna Zafar
 **A passionate AI Engineer || Automation Specialist || AI Strategy Consultant**
 
-Email Me 👉 ✉️ **amnaatvc@gmail.com** For Collaboration or Project 😊
+Email Me 👉 ✉️ **amnaabwork@gmail.com** For Collaboration or Project 😊
 
 **I’m currently working on:** Exploring AI-powered automation, lead generation systems, and intelligent solutions to   simplify business processes and improve productivity.
 
@@ -13,7 +13,7 @@ Email Me 👉 ✉️ **amnaatvc@gmail.com** For Collaboration or Project 😊
 
 **Ask me about:** Artificial Intelligence, Generative AI, AI Automation, Lead Generation, Business Research, and AI-powered productivity tools.
 
-**How to reach me:** You can contact me via email at amnatvc@gmail.com or Phone no. : 03701282304 
+**How to reach me:** You can contact me via email at amnaabwork@gmail.com or Phone no. : 03701282304 
 
 **Fun fact:** I Love Pasta with extra sauce.
 
